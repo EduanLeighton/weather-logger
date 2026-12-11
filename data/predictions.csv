@@ -111,4 +111,5 @@ location,predicted_on,target_date,predicted_temp_c,actual_temp_c,abs_error_c
 "Lichtenburg, North West",2026-12-07,2026-12-08,19.81,27.1,7.29
 "Lichtenburg, North West",2026-12-08,2026-12-09,22.33,27.1,4.77
 "Lichtenburg, North West",2026-12-09,2026-12-10,26.84,30.6,3.76
-"Lichtenburg, North West",2026-12-10,2026-12-11,24.66,,
+"Lichtenburg, North West",2026-12-10,2026-12-11,24.66,29.4,4.74
+"Lichtenburg, North West",2026-12-11,2026-12-12,24.72,,

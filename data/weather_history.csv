@@ -139,3 +139,4 @@ date,time_utc,location,temperature_c,feels_like_c,humidity_pct,wind_speed_kmh,pr
 2026-12-14,10:24:07,"Lichtenburg, North West",25.8,24.9,44,22.3,0.03,15.5,27.9,Light drizzle
 2026-12-15,16:21:33,"Lichtenburg, North West",24.9,24.9,47,6.0,0.0,16.2,26.7,Mainly clear
 2026-12-16,10:02:51,"Lichtenburg, North West",27.6,30.8,41,2.3,0.03,17.0,28.9,Light drizzle
+2026-12-17,02:57:35,"Lichtenburg, North West",17.9,18.3,73,4.4,0.0,17.8,31.4,Clear sky
